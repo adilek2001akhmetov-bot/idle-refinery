@@ -8,10 +8,4 @@
 *.tmp
 
 # Android system files
-.nomedia# Godot 4+ specific ignores
-.godot/
-/android/
-.godot/
-.export/
-*.tmp
-
+.nomedia
