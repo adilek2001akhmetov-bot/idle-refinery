@@ -1,0 +1,17 @@
+# Godot temporary files
+.godot/
+
+# Export files
+.export/
+
+# Temporary files
+*.tmp
+
+# Android system files
+.nomedia# Godot 4+ specific ignores
+.godot/
+/android/
+.godot/
+.export/
+*.tmp
+

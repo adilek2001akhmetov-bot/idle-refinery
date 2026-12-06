@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://4txhpk7sp1he"]
+
+[ext_resource type="Script" uid="uid://dhe8gyc11ar1n" path="res://at_unit.gd" id="1_s730b"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bom8r"]
+size = Vector2(150, 220)
+
+[node name="AT_Unit" type="Node2D" unique_id=94089436]
+script = ExtResource("1_s730b")
+
+[node name="UnitBody" type="Polygon2D" parent="." unique_id=1622259714]
+color = Color(0.654902, 0.6666667, 0.627451, 1)
+polygon = PackedVector2Array(0, -55, 75, 0, 0, 55, -75, 0)
+
+[node name="UnitSide" type="Polygon2D" parent="UnitBody" unique_id=903141490]
+color = Color(0.45490196, 0.47843137, 0.44705883, 1)
+polygon = PackedVector2Array(75, 0, 0, 55, 0, 110, 75, 50)
+
+[node name="UnitSide2" type="Polygon2D" parent="UnitBody" unique_id=390257317]
+color = Color(0.45490196, 0.47843137, 0.44705883, 1)
+polygon = PackedVector2Array(-75, 0, 0, 55, 0, 110, -75, 50)
+
+[node name="UnitTop" type="Polygon2D" parent="." unique_id=1947238171]
+color = Color(0.7607843, 0.77254903, 0.73333335, 1)
+polygon = PackedVector2Array(0, -55, 75, 0, 0, 55, -75, 0)
+
+[node name="SelectionArea" type="Area2D" parent="." unique_id=1211609273]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SelectionArea" unique_id=1120545448]
+position = Vector2(0, 15)
+shape = SubResource("RectangleShape2D_bom8r")
+
+[node name="SelectionIndicator" type="Polygon2D" parent="." unique_id=1605299626]
+visible = false
+position = Vector2(-1, 22)
+color = Color(0.9490196, 0.75686276, 0.30588236, 1)
+polygon = PackedVector2Array(0, -75, 95, 0, 0, 75, -95, 0)
