@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dneljcfeo1x7b" path="res://grid_visual.gd" id="1_ig7tw"]
 [ext_resource type="PackedScene" uid="uid://4txhpk7sp1he" path="res://at_unit.tscn" id="2_0xm2m"]
+[ext_resource type="Script" uid="uid://box8dgagu8b08" path="res://camera_controller.gd" id="3_camera"]
 
 [node name="Main" type="Control" unique_id=69457037]
 layout_mode = 3
@@ -20,16 +21,21 @@ offset_right = 1152.0
 offset_bottom = 648.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
 offset_transform_enabled = true
 color = Color(0.34901962, 0.40392157, 0.36078432, 1)
 
 [node name="World" type="Node2D" parent="." unique_id=379086198]
 
+[node name="Camera2D" type="Camera2D" parent="World" unique_id=500000001]
+position = Vector2(576, 324)
+script = ExtResource("3_camera")
+
 [node name="ground" type="Node2D" parent="World" unique_id=1196674555]
 
 [node name="GroundTitle" type="Polygon2D" parent="World/ground" unique_id=1467405115]
 color = Color(0.52156866, 0.54509807, 0.47058824, 1)
-polygon = PackedVector2Array(576, 80, 1050, 324, 576, 568, 102, 324)
+polygon = PackedVector2Array(576, 80, 1050, 324, 663.1308, 523.1478, 576, 568, 102, 324)
 
 [node name="GroundOutline" type="Line2D" parent="World/ground" unique_id=1847181953]
 points = PackedVector2Array(576, 80, 1050, 324, 576, 568, 102, 324)
